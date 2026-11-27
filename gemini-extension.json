@@ -1,0 +1,10 @@
+{
+  "name": "stabledomains-mcp",
+  "version": "1.0.0",
+  "description": "Search domain availability, live price quotes, name suggestions, drop radar, valuation, WHOIS/RDAP, DNS and email checks, and domain history. 11 public domain tools, no purchases. Built for AI agents and developers.",
+  "mcpServers": {
+    "stabledomains": {
+      "httpUrl": "https://stabledomains.net/api/mcp/discover"
+    }
+  }
+}
