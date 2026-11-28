@@ -11,6 +11,28 @@ This authless remote Streamable HTTP server exposes 11 public domain tools with 
 Endpoint: https://stabledomains.net/api/mcp/discover
 Docs: https://stabledomains.net
 
+## Add to Kiro
+
+[Add to Kiro](kiro://kiro.mcp/add?name=stabledomains&config=%7B%22url%22%3A%22https%3A//stabledomains.net/api/mcp/discover%22%7D)
+
+Or add this to `~/.kiro/settings/mcp.json` (or `.kiro/settings/mcp.json` in your workspace):
+
+```json
+{
+  "mcpServers": {
+    "stabledomains": {
+      "url": "https://stabledomains.net/api/mcp/discover"
+    }
+  }
+}
+```
+
+## Privacy Policy
+https://stabledomains.net/privacy
+
+## Support
+support@stabledomains.net
+
 ## Tools
 - search_domains
 - quote_domain
