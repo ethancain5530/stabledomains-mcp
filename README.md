@@ -1,5 +1,7 @@
 # StableDomains for Gemini CLI
 
+[![StableDomains MCP connector](https://glama.ai/mcp/connectors/net.stabledomains/registrar/badges/score.svg)](https://glama.ai/mcp/connectors/net.stabledomains/registrar)
+
 Public Gemini CLI extension for the StableDomains discover MCP. Built for AI agents and developers.
 
 This authless remote Streamable HTTP server exposes 11 public domain tools with no purchases: search domain availability, live price quotes, name suggestions, drop radar, valuation, WHOIS/RDAP, DNS and email checks, and domain history. It cannot buy, renew, transfer, or change DNS or forwarding.
